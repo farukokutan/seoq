@@ -77,6 +77,42 @@ main { flex: 1; position: relative; z-index: 1; }
 .sq-brand:hover .sq-shuttle-body, .sq-orbit-hub:hover .sq-shuttle-body { animation: sqShuttleLaunch 0.55s ease-in-out infinite alternate; }
 
 /* Home Orbit */
+.hero-title {
+  margin: 0 0 1.25rem;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(2.35rem, 5vw, 3.95rem);
+  font-weight: 600;
+  letter-spacing: -0.036em;
+  line-height: 1.08;
+  text-wrap: balance;
+  color: #ffffff;
+}
+
+.hero-title .serif-accent {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.15em;
+  letter-spacing: -0.01em;
+  padding-right: 0.04em;
+  color: #ffffff;
+}
+
+.hero-title .hero-subtitle {
+  display: block;
+  margin-top: 10px;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(1.65rem, 3.45vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  text-wrap: balance;
+  background: linear-gradient(180deg, #eaeaea 0%, #8b8b8b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 .sq-home-hero { display: flex; flex-direction: column; align-items: center; padding: 2.5rem 1rem 3rem; text-align: center; }
 @media (min-width: 640px) { .sq-home-hero { padding: 3rem 2rem 3.5rem; } }
 .sq-orbit-wrap { position: relative; width: 100%; max-width: 56rem; height: 220px; margin: 0 auto 2rem; user-select: none; overflow: visible; }

@@ -19,8 +19,12 @@ export default async function HomePage() {
     <div className="sq-home-hero">
       <OrbitSwarm initialBadge={settings.swarmBadgeText} />
 
-      <h1 className="sq-h1" style={{ maxWidth: '48rem', marginBottom: '1rem' }}>
-        {settings.heroTitle}
+      <h1 className="hero-title">
+        From <span className="serif-accent">Query</span> to <span className="serif-accent">Quality.</span>
+        <span className="hero-subtitle">
+          The Autonomous Search &amp;<br />
+          Intelligence Engine.
+        </span>
       </h1>
 
       <p className="sq-lead" style={{ maxWidth: '42rem', marginBottom: '1.85rem' }}>

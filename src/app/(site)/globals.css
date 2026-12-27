@@ -45,7 +45,9 @@ main { flex: 1; position: relative; z-index: 1; }
 .sq-header-wrap { width: 100%; padding: 0 1rem; }
 @media (min-width: 640px) { .sq-header-wrap { padding: 0 2rem; } }
 .sq-header-inner { width: 100%; max-width: var(--sq-max-w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.55rem 0; }
-.sq-brand { display: flex; align-items: center; gap: 0.5rem; flex: none; font-family: var(--sq-font-display); font-size: 1.25rem; font-weight: 600; letter-spacing: -0.025em; color: var(--sq-fg); }
+.sq-brand { display: inline-flex; align-items: center; gap: 11px; flex: none; text-decoration: none; }
+.sq-brand .sq-shuttle-mascot { display: block; width: auto; height: 30px; color: #FF6B2B; filter: none; }
+.sq-brand .sq-wordmark { display: block; width: auto; height: 21px; transform: translateY(2px); filter: none; }
 .sq-nav { display: none; align-items: center; gap: 1.5rem; }
 @media (min-width: 900px) { .sq-nav { display: flex; } }
 .sq-nav a { padding: 0.5rem 0; font-size: 0.9375rem; font-weight: 600; color: var(--sq-muted); transition: color 0.18s ease; position: relative; }

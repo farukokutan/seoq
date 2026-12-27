@@ -109,27 +109,6 @@ export default async function BlogArticlePage({
       <div className="sq-article-layout">
         <article className="sq-article-content">
           <RichTextView content={post.content} />
-
-          {settings.newsletterEnabled && (
-            <div className="sq-cta-band" style={{ margin: '3rem 0 0', padding: '2rem 1.5rem', textAlign: 'left' }}>
-              <div className="sq-eyebrow" style={{ marginBottom: '0.75rem' }}>
-                <span className="sq-dot" />
-                Newsletter
-              </div>
-              <h3 style={{ fontFamily: 'var(--sq-font-display)', fontSize: '1.3rem', margin: '0 0 0.4rem' }}>
-                Get the next research note via email.
-              </h3>
-              <p style={{ margin: '0 0 1.25rem', maxWidth: 'none' }}>
-                Practical breakdowns on GEO, AEO, and autonomous search engineering.
-              </p>
-              <WaitlistForm
-                type="newsletter"
-                placeholder="Enter your work email..."
-                buttonText="Subscribe"
-                align="left"
-              />
-            </div>
-          )}
         </article>
 
         <aside className="sq-toc" aria-label="Table of contents">

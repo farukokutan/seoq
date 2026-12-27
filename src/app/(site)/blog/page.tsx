@@ -1,8 +1,7 @@
 import React from 'react'
 import type { Metadata } from 'next'
-import { getCms, getSiteSettings } from '@/lib/payload'
+import { getCms } from '@/lib/payload'
 import { BlogIndexClient, type PostSummary } from '@/components/BlogIndexClient'
-import { WaitlistForm } from '@/components/WaitlistForm'
 
 export const dynamic = 'force-dynamic'
 
@@ -16,7 +15,7 @@ function fmtDate(val: string | Date) {
 }
 
 export default async function BlogPage() {
-  const [settings, payload] = await Promise.all([getSiteSettings(), getCms()])
+  const payload = await getCms()
   const res = await payload.find({
     collection: 'posts',
     where: { status: { equals: 'published' } },
@@ -49,20 +48,6 @@ export default async function BlogPage() {
       </section>
 
       <BlogIndexClient posts={posts} />
-
-      {settings.newsletterEnabled && (
-        <div className="sq-container">
-          <div className="sq-cta-band">
-            <h2 className="sq-h2">Get new research in your inbox.</h2>
-            <p>No fluff — just practical teardowns on AI search visibility, entity graphs, and autonomous workflows.</p>
-            <WaitlistForm
-              type="newsletter"
-              placeholder="Enter your work email..."
-              buttonText="Subscribe"
-            />
-          </div>
-        </div>
-      )}
     </div>
   )
 }
